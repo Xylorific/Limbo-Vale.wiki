@@ -46,6 +46,7 @@ This is where the Swarmer-type Slime enemy will be introduced to the player. A s
 # 6. Demonic Alter
 **Narrative**
 As the supply of Lucinite began to diminish, the people of Limbo Vale heard the call of a terrible hunger howling to be filled. Whispers calling for sacrifice drove people to madness and decay. Where blood pools from the alter, Lucinite has begun to grow.
+
 **Gameplay**
 This is the boss-fight before the boss-fight. A zombie waits on the alter, a knight standing by its side, ready for the sacrifice. 
 
@@ -53,5 +54,6 @@ This is the boss-fight before the boss-fight. A zombie waits on the alter, a kni
 # 7. Elevator to Surface
 **Narrative**
 The only Earth-bound way in-and-out of this town, the player arrives in the nick of time. The towns demonic forces have all gathered here, ready to begin their invasion of the surface. It's up to the player to beat them back and save the world.
+
 **Gameplay**
 We see all of the enemies here. Two knights wait at the front line, baiting the player in. Slimes wait on the second floor for an opportunity to hop onto the player. Zombies are used as a front line to defend the Death Knights behind them. Once the player manages to beat them all and call the elevator, a Shambler is brought down for the player to fight. Their final challenge to win the level.
