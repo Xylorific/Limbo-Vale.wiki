@@ -1,5 +1,6 @@
 With the discovery of Lucinite deep in these caves, a government facility was quickly established. Many of the Earth's brightest minds traveled to Limbo Vale in hopes of studying the rare mineral, many blissfully unaware of the dark forces boring into their souls. A bubble diagram was created to flesh out this level, each this its own narrative and gameplay purpose.
 
+![Uploading image.png…]()
 
 
 # 1. Jail
