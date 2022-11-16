@@ -32,8 +32,7 @@ After being ambushed by the Knight at the entrance, the player will push into th
 Obsessed with harnessing the power of this precious mineral, the world government oversaw the creation of this facility. Massive machines where designed to see how the crystal would react to a variety of conditions, hoping to find a way to harness its radioactive properties. The deeper they understood the Lucinite, the more it corrupted them.
 
 **Gameplay**
-Placing zombies on the ground level and two death knight at the upper levels will mix these threats to create a situation where the player is constantly being required to dodge.
-
+Placing zombies on the ground level and two death knight at the upper levels will mix these threats to create a situation where the player is constantly being required to dodge. This is also where I want to introduce the player to "rifts", portals that open in the world to release enemies. To make this effect happen, set a trigger up to destroy a wall with a portal brush inside it. This will make it seem like the portal appears out of nowhere. This will also allow enemies that where stuck behind the walls to move outward.
 
 # 5. Demonic Cave
 **Narrative**
