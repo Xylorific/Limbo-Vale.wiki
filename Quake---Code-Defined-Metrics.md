@@ -28,7 +28,7 @@ Based on this line of code, the only parameter for being able to move upward is 
 ![image](https://user-images.githubusercontent.com/71472849/203658758-9bea0430-f090-418b-b9b8-513de8097f86.png)
 
 
-# Slide Friction
-
-
 # Jump Height
+
+
+# Slide Friction
