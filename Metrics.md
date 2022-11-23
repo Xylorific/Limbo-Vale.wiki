@@ -33,6 +33,8 @@ The Zombie is also given an upgrade. More used as a way to guide the player arou
 # Weapons
 The two main weapons are the Lightning Gun, Grenade Launcher and the Shotgun.
 
+![image](https://user-images.githubusercontent.com/71472849/203627441-dbc816ee-6537-46ac-bbb9-dd5210a8c918.png)
+
 ![image](https://user-images.githubusercontent.com/71472849/203447527-bb7c5014-713f-4154-b776-c22b236efb03.png)
 
 
