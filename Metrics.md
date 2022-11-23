@@ -1,6 +1,9 @@
 A vital part of any professional map, these are the general metrics that will be used on my Quake Singleplayer Map, "Limbo Vale."
 
+# Player Metrics
 ![image](https://user-images.githubusercontent.com/71472849/203636107-23bcb17f-067e-448e-9081-17a9d104f819.png)
+
+
 
 
 # Map Metrics
