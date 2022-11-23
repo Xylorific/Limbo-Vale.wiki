@@ -4,13 +4,16 @@ Finding metrics that feel comfortable to a player can only take a designer so fa
 
 
 # Stairs
+This section will heavily reference the code in _pmove.c_, _pmove.h_, and _mathlib.c_ located in Quake/QW/client.
 
-Referencing the code _pmove.c_ located in Quake/QW/client, step height is defined as 18 quake units.
-
+Step height is defined as 18 quake units:
 ![image](https://user-images.githubusercontent.com/71472849/203652414-c1c12b11-ae5e-4151-9642-913903079642.png)
 
-
+This is the code that determines the upward movement of a player on stairs:
 ![image](https://user-images.githubusercontent.com/71472849/203652473-31e99b91-5b0f-467e-90c3-f1bcdd99fa35.png)
+
+Looking into it, the only parameter for being able to move upward is that StepSize does not exceed 18 quake units. That means there is no steepness that is tested for. Theoretically, it would allow for a 1x18 unit stairs:
+![image](https://user-images.githubusercontent.com/71472849/203660023-d7be2bab-950f-4190-beaa-7e416502f08e.png)
 
 
 
