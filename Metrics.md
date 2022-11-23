@@ -1,5 +1,8 @@
 A vital part of any professional map, these are the general metrics that will be used on my Quake Singleplayer Map, "Limbo Vale."
 
+![image](https://user-images.githubusercontent.com/71472849/203636107-23bcb17f-067e-448e-9081-17a9d104f819.png)
+
+
 # Map Metrics
 The first thing test where the stairs. There are two main types, the longer type which feel more natural and the shorter type used for smaller spaces. In either case, a smoothed ramp collision of the stairs is created then aligned over the original to create a smooth feeling of travel.
 
