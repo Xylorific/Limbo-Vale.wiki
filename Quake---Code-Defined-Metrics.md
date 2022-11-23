@@ -14,7 +14,7 @@ This is the code that determines the upward movement of a player on stairs:
 
 ![image](https://user-images.githubusercontent.com/71472849/203652473-31e99b91-5b0f-467e-90c3-f1bcdd99fa35.png)
 
-![Alt Text](Stairs.gif)
+![alt text](https://github.com/Xylorific/Limbo-Vale/blob/main/Stairs.gif)
 
 
 
