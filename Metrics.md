@@ -43,6 +43,9 @@ The two main weapons are the Lightning Gun, Grenade Launcher and the Shotgun.
 
 ![image](https://user-images.githubusercontent.com/71472849/203627441-dbc816ee-6537-46ac-bbb9-dd5210a8c918.png)
 
+![image](https://user-images.githubusercontent.com/71472849/203844531-7802b0f6-3158-48ae-a7bf-88b98ea9cb13.png)
+
+
 
 # Special Features
 Door Exploded Open
