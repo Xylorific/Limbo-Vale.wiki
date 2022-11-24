@@ -41,7 +41,7 @@ The two main weapons are the Lightning Gun, Grenade Launcher and the Shotgun.
 
 ![image](https://user-images.githubusercontent.com/71472849/203447527-bb7c5014-713f-4154-b776-c22b236efb03.png)
 
-![image](https://user-images.githubusercontent.com/71472849/203844996-2fc98a77-9d13-411e-986b-b4bd0234c9c7.png)
+![image](https://user-images.githubusercontent.com/71472849/203857377-435ce082-6080-41a9-bf52-6870a8b8bcbb.png)
 
 
 # Special Features
