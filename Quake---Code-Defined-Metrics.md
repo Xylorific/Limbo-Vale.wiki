@@ -15,11 +15,13 @@ This is the code that determines the upward movement of a player on stairs:
 ![image](https://user-images.githubusercontent.com/71472849/203652473-31e99b91-5b0f-467e-90c3-f1bcdd99fa35.png)
 
 Based on this line of code, the only parameter for being able to move upward is that step size does not exceed 18 quake units. That means there is no steepness that is tested for. Theoretically, it would allow for a 1x18 unit stairs:
+
 ![image](https://user-images.githubusercontent.com/71472849/203660023-d7be2bab-950f-4190-beaa-7e416502f08e.png)
 
 ![alt text](https://github.com/Xylorific/Limbo-Vale/blob/main/Stairs.gif)
 
 Or in essences, a ladder:
+
 ![image](https://user-images.githubusercontent.com/71472849/203672833-96a10019-2e0a-41ab-9fde-76a06e68ff54.png)
 
 
