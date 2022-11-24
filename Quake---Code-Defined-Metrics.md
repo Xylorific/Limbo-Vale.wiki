@@ -19,7 +19,8 @@ Based on this line of code, the only parameter for being able to move upward is 
 
 ![alt text](https://github.com/Xylorific/Limbo-Vale/blob/main/Stairs.gif)
 
-
+Or in essences, a ladder:
+![image](https://user-images.githubusercontent.com/71472849/203672833-96a10019-2e0a-41ab-9fde-76a06e68ff54.png)
 
 
 
