@@ -29,6 +29,9 @@ Based on this line of code, the only parameter for being able to move upward is 
 
 
 # Jump Height
+The player's ability to jump is defined in in the JumpButton function (also in _pmove.c_):
+![image](https://user-images.githubusercontent.com/71472849/203667585-698d39a4-ea52-47d7-abeb-a86ad732f2de.png)
 
+The body of the code is mostly related to special jump conditions, however looking at the very end, we can see _pmove.velocity[2] += 270_. Essentially, when the player presses space, the player's upward velocity is increased by 270.
 
 # Slide Friction
