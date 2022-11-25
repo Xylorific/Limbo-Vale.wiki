@@ -18,7 +18,7 @@ With no way to crouch in the game, cover is relatively straight forward. Either 
 
 In terms of doors, the map will mainly use destroyable double doors in the smaller door frames. The large door frames won't have doors and will be used for larger, more open rooms.
 ![image](https://user-images.githubusercontent.com/71472849/203446964-6ac6467e-957d-40d4-a34f-0d774a183c0a.png)
-![image](https://user-images.githubusercontent.com/71472849/203446869-9c2f29de-30ec-4a54-b902-2234d5258556.png)
+![image](https://user-images.githubusercontent.com/71472849/204057705-7bb31787-4d61-492f-ae8f-16b1f307a27e.png)
 
 # Enemies
 Through the use of "map hacks" the main enemies are going to be knights and zombies. By modifying the knight's th_missile key/value pair, they are able to become ranged shambler casters (ranged one), grenade launchers (ranged two), and can gain the ability to jump (melee/rusher). I use all three in different quantities for this map.
