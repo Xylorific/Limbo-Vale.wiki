@@ -43,7 +43,7 @@ The two main weapons are the Lightning Gun, Grenade Launcher and the Shotgun.
 By looking directly at the programming (specifically what's outlined in weapons.qc in the Quake qw-qc github repository), an exact limit on grenade launcher ranger explosion radius was determined. A more thorough analysis is required to determine the predetermined projectile range; the current units are determined through play-testing.
 ![image](https://user-images.githubusercontent.com/71472849/203857377-435ce082-6080-41a9-bf52-6870a8b8bcbb.png)
 The exact range & damage on the Shotgun and Lightning gun was easier to determine from the code. The rate of fire was determined through recording gameplay and noting the ammo before and after a second had passed.
-![image](https://user-images.githubusercontent.com/71472849/204050568-abb957d7-a8b4-4631-bc0c-998ce9a0dc92.png)
+![image](https://user-images.githubusercontent.com/71472849/204073337-ce9927f1-9ae9-470b-ba35-f47ab8b379a5.png)
 
 
 # Special Features
