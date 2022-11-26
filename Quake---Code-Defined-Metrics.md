@@ -25,17 +25,3 @@ Or in essences, a ladder:
 ![image](https://user-images.githubusercontent.com/71472849/203672833-96a10019-2e0a-41ab-9fde-76a06e68ff54.png)
  
 ***NOTE:** the best use for this technique is to put a clip texture over the climbable surface, then place another brush behind the climbable one. This allows any surface to appear climbable.
-
-
-# Velocity
-![image](https://user-images.githubusercontent.com/71472849/203658741-3245eefe-18e8-45e4-8186-10af258b03ae.png)
-![image](https://user-images.githubusercontent.com/71472849/203658758-9bea0430-f090-418b-b9b8-513de8097f86.png)
-
-
-# Jump Height
-The player's ability to jump is defined in in the JumpButton function (also in _pmove.c_):
-![image](https://user-images.githubusercontent.com/71472849/203667585-698d39a4-ea52-47d7-abeb-a86ad732f2de.png)
-
-The body of the code is mostly related to special jump conditions, however looking at the very end, we can see _pmove.velocity[2] += 270_. Essentially, when the player presses jump button, their upward velocity vector is activated.
-
-# Slide Friction
