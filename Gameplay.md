@@ -2,4 +2,4 @@ This is the nearly complete greybox for my singleplayer Quake level, "Limbo Vale
 
 ![image](https://user-images.githubusercontent.com/71472849/206037301-88dbef6d-b952-4827-bbff-c813756181aa.png)
 
-Link to video walkthrough with explanation of process: ![image](https://user-images.githubusercontent.com/71472849/204655126-00d5a3dd-0118-41c9-bbf3-a6e3884de77c.png)[(Link to video)](https://www.youtube.com/watch?v=lmnf2d7kU-I)
+Link to video walkthrough with explanation of process: ![(Link to video)](https://www.youtube.com/watch?v=1uEqgDp1iI4)
