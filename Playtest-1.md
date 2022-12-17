@@ -5,4 +5,4 @@ This is an image of my map "Limbo Vale" from its first playtest session. Using M
 
 # Playtest Session 1 - 12/6/2022
 
-All data from the playtest session can be downloaded here(![alt text](https://github.com/Xylorific/Limbo-Vale/blob/main/Stairs.gif)
+All data from the playtest session can be downloaded here(![alt text](https://github.com/Xylorific/Limbo-Vale/blob/main/Week%2014%20-%20Limbo%20Vale(1-6).xlsx)
