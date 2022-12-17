@@ -13,6 +13,7 @@ Next, the process to access the vault to gain access to the Church seemed un-int
 
 
 The final major changes are the completion of the Church and swapping the Wizard Tower for a Power Station. The Church is now a far more interesting gameplay space with a mild wind and curved geometry. The Power Station has one final puzzle including the lightning rods.
+
 Before:
 ![image](https://user-images.githubusercontent.com/71472849/207506887-09310c89-a126-4b13-8635-a614cb0b4e95.png)
 
