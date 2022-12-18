@@ -7,8 +7,10 @@ In this section, I'll go over highlights from the data to determine what needs i
 
 ## Economics of Game Pickups
 ![image](https://user-images.githubusercontent.com/71472849/208271992-53e27e7e-d4fb-4adf-be64-fbc1d65bece8.png)
+
 This is the value that increased the least between these two iterations, so it needs to be addressed before the final iteration. I put the shotgun ammo earlier in the map, but it wasn't enough. The best option will be to move it to the end of the player tutorial. Additionally, it would be worth putting the key to the "shop" earlier in the map. This will give the player easy access to more health and ammo.
 
 ## Guide the Player MORE
 ![image](https://user-images.githubusercontent.com/71472849/208272094-b1df5fdd-e6e2-488d-9d96-c74d8df1d80c.png)
+
 Though there are more players that reached the end of the level this time, there was still difficulty. There needs to be an even greater visual indicator drawing the player's eye towards the sections that need charging. The first idea that comes to mind is adding repeating lightning bolts generated from those locations.
