@@ -9,3 +9,10 @@ In this section, I'll go over highlights from the data to determine what needs i
 
 ## Clarity of Progression
 ![image](https://user-images.githubusercontent.com/71472849/208270021-ab1a9113-6a3d-44c6-a0bb-613d1de1d43d.png)
+Clearly there is an issue with players figuring out where to go. To fix this, an obvious visual indicator should be used to tell the player where to go. Using the lighting rods to tell players where to go to progress could work if the concepts are tied together properly. 
+![image](https://user-images.githubusercontent.com/71472849/208270524-85fb03dd-0b4a-4307-8f64-05cf79134d97.png)
+This ties into another issue: the new mechanics are not obvious to the player. To address both of these issues, the lightning rod should be placed in a short tutorial room at the start of the level. Additionally, the crystals breaking mechanic should be reskinned into a generator requiring charge. These generators could then be placed into power lines throughout the map that would serve as a visual indicator of where to go to for the player.
+
+## Economics of Pickups
+![image](https://user-images.githubusercontent.com/71472849/208270632-e7cea340-a887-48e7-982a-50bab0c73584.png)
+The next largest take-away from this playtest session is the need to give the player more plentiful health and ammo pick-ups throughout the map. Instead of having them placed in the corners of rooms, I should have them placed towards the center. I should also aim to have at least one pick-up per room.
