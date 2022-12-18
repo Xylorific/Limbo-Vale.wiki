@@ -13,9 +13,9 @@ In this section, I'll go over highlights from the data to determine what needs i
 This is the value that increased the least between these two iterations, so it needs to be addressed before the final iteration. I put the shotgun ammo earlier in the map, but it wasn't enough. The best option will be to move it to the end of the player tutorial. Additionally, it would be worth putting the key to the "shop" earlier in the map. This will give the player easy access to more health and ammo.
 
 ### Guide the Player MORE
-![image](https://user-images.githubusercontent.com/71472849/208272094-b1df5fdd-e6e2-488d-9d96-c74d8df1d80c.png)
+![image](https://user-images.githubusercontent.com/71472849/208272599-7c6ff126-f30d-4783-b6f2-29c9baa55991.png)
 
-Though there are more players that reached the end of the level this time, there was still difficulty. There needs to be an even greater visual indicator drawing the player's eye towards the sections that need charging. The first idea that comes to mind is adding repeating lightning bolts generated from those locations.
+Though most players reached the end of the level this time, there was still difficulty for some. There needs to be an even greater visual indicator drawing the player's eye towards the sections that need charging. The first idea that comes to mind is adding repeating lightning bolts generated from those locations.
 
 ###Polish Further
 ![image](https://user-images.githubusercontent.com/71472849/208272358-1e1cd5cd-2696-478c-af71-7690726b8d16.png)
