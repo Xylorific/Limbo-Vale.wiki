@@ -5,7 +5,7 @@ This is an image of my map "Limbo Vale" from its second play test session. Using
 # Playtest Session 2 - 12/13/2022
 In this section, I'll go over highlights from the data to determine what needs improvement. All playtest session data can be found in this project's main under the name "Limbo Vale - Playtest 2 (Week 15)(1-4).xlsx" or at this link https://forms.office.com/Pages/AnalysisPage.aspx?AnalyzerToken=JGmfqoNS09elZVHXgvf2NLAogtZvcrUC&id=iPI-JJl3_E6v9f3k4_HJjRxd32H_N3xChvvhy1-WR11UMFNTUEVBWDEzMDFZNVc5SVI4SE9STTYwMS4u
 
-##Key Takeaways
+## Key Takeaways
 
 ### Economics of Game Pickups
 ![image](https://user-images.githubusercontent.com/71472849/208272550-41f25b7c-9569-4f59-8331-03e1574024ec.png)
@@ -17,9 +17,9 @@ This is the value that increased the least between these two iterations, so it n
 
 Though most players reached the end of the level this time, there was still difficulty for some. There needs to be an even greater visual indicator drawing the player's eye towards the sections that need charging. The first idea that comes to mind is adding repeating lightning bolts generated from those locations.
 
-###Polish Further
+### Polish Further
 ![image](https://user-images.githubusercontent.com/71472849/208272358-1e1cd5cd-2696-478c-af71-7690726b8d16.png)
-This is mainly relating to the generators triggers messages properly. In this last playtest session, they were supposed to send messages that helped guide the player, but they did not work for some reason. This needs to be fixed for the final version.
+This is the first playtest sesssion this question was asked at. For this map to be fully polished, there are is a major hiccup that needs to be addressed. When the generators are fully charged, it's supposed to trigger a message that helps guide the player. In this last playtest session, these messages did not trigger. I need to figure out why this happened and fix it for the final version.
 
 ## Iteration Ideas
 * Put the shotgun ammo earlier in the map
