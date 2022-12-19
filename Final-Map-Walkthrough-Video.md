@@ -4,4 +4,4 @@ This is a screenshot of the finished version of my singleplayer Quake map "Limbo
 
 To check out the map for yourself, download the official release [here](https://github.com/Xylorific/Limbo-Vale/releases/tag/v1.0.0).
 
-Alternatively, check out the commentated video walk through [here](https://www.youtube.com/channel/UCWLLQ4eSFN3XfBr7xmGlRAQ).
+Alternatively, check out the commentated video walk through [here](https://www.youtube.com/watch?v=r1IV0QhOar8).
